@@ -1,0 +1,20 @@
+{
+  "name": "pyqcow",
+  "package": "libqcow-python",
+  "version": "1.0.0",
+  "title": "مكتبة pyqcow للغة APL",
+  "description": "مكتبة pyqcow للغة APL. كلمات عربية للغة APL تلف حزمة pyqcow.",
+  "entry": "pyqcow_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libqcow-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyqcow"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyqcow"
+}
